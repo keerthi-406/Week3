@@ -1,0 +1,74 @@
+Access Modifiers in Java:
+
+Access modifiers control who can access variables, methods, and classes.
+
+Java has 4 main access levels:
+
+public
+
+private
+
+protected
+
+default (no keyword)
+
+Below are the three you asked for.
+
+ 1. public
+ Accessible everywhere
+
+Same class
+
+Same package
+
+Different package
+
+From any class or object
+
+ Use when you want full access
+
+Example: methods that must be called from other classes.
+
+ Example meaning:
+
+If a variable/method is public, all classes can use it.
+
+2. private
+ Accessible only inside the same class
+
+Cannot be accessed from another class
+
+Cannot be accessed by subclass
+
+Cannot be accessed by object
+
+ Use when you want to protect data
+
+Example: passwords, balances, internal data.
+
+ Example meaning:
+
+If a method/variable is private, only the class itself can use it.
+
+ 3. protected
+ Accessible in:
+
+Same class
+
+Same package
+
+Subclasses (even in different package)
+
+ Use when you want to allow child classes to access data.
+ Example meaning:
+
+If a member is protected, subclasses can use it, but outside classes cannot.
+Real-Life Example 
+
+Imagine:
+
+public → like a public park (anyone can enter)
+
+private → like your bedroom (only you can enter)
+
+protected → like your family home (family can enter, outsiders cannot)

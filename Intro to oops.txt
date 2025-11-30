@@ -1,0 +1,51 @@
+Introduction to Object-Oriented Programming:
+
+It helps to organize code using objects just like how the things work in real life
+For example:
+ 1.A Car has properties (color, model, speed) and actions (start, stop).
+
+2.A Student has properties (name, roll no, marks) and actions (study, write exam).
+
+In OOP, we represent such real-life things in code using classes and objects.
+
+Classes and Objects:
+CLASS: 
+
+A class is a blueprint.It defines:
+
+Properties (variables)
+
+Behaviors (methods)
+
+But a class does not have real data until an object is made.
+
+Example (Real Life)
+
+Class: Mobile Phone
+
+Properties → brand, color, price
+
+Behaviors → call(), message(), takePhoto()
+
+This is just a design.
+
+Objects: 
+An object is a real thing created from a class.
+
+It has:
+
+Its own memory
+
+Actual data
+
+Ability to perform actions
+
+ Example (Real Life)
+
+Objects of Mobile class:
+
+mobile1 → Samsung, Black, ₹15,000
+
+mobile2 → iPhone, White, ₹80,000
+
+Both different, but created from the same blueprint.

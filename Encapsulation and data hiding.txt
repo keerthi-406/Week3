@@ -1,0 +1,83 @@
+Encapsulation and data hiding:
+
+ Real-Life Example: ATM (Bank Account)
+ Encapsulation
+Encapsulation means wrapping data and methods together inside one unit (class).
+Just like:
+
+
+Your ATM card + PIN + account balance are part of one system (bank account).
+
+
+You cannot directly change your bank balance.
+
+
+You can only access it through ATM operations like:
+
+
+withdraw
+
+
+deposit
+
+
+checkBalance
+
+
+
+
+This is encapsulation — everything is inside one shell, and you interact only through allowed functions.
+
+ Data Hiding
+Data hiding means protecting important data from direct access.
+Example:
+
+
+You can’t see your exact bank account balance without entering your PIN.
+
+
+You cannot directly take money from the bank vault.
+
+
+You must go through the ATM machine, which checks:
+
+
+Are you the right user?
+
+
+Do you have enough balance?
+
+
+
+
+So the balance is hidden, and you access it only through secure methods.
+
+ Java Example (Encapsulation + Data Hiding)
+class BankAccount {
+
+    // Data Hiding: private variables
+    private double balance;
+
+    // Encapsulation: methods to access data
+    public void deposit(double amount) {
+        balance += amount;
+    }
+
+    public void withdraw(double amount) {
+        if(amount <= balance) {
+            balance -= amount;
+        } else {
+            System.out.println("Insufficient balance!");
+        }
+    }
+
+    public double getBalance() {
+        return balance;
+    }
+}
+
+
+ Simple Explanation
+ConceptMeaningReal-Life ExampleEncapsulationBinding data + methodsATM machine, Bank accountData HidingProtecting data using privatePIN protects your money
+
+If you want, I can give another real-life example (like Mobile Phone, Medical Report, College Student Record) OR show how to create multiple objects from a class.

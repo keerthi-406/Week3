@@ -1,0 +1,90 @@
+Constructors and method overloading:
+ 
+ 1. Constructors in Java
+
+A constructor is a special method used to initialize an object.
+
+✔ Key points about constructors:
+
+Constructor name = class name
+
+No return type (not even void)
+
+Automatically called when an object is created
+
+Used to assign initial values
+
+✔ Types of Constructors:
+a) Default Constructor
+
+Created automatically if you don’t write any constructor
+
+Example:
+
+class Student {
+    Student() {   // Default Constructor
+        System.out.println("Default constructor called");
+    }
+}
+
+b) Parameterized Constructor
+
+Used to pass values at the time of object creation
+
+class Student {
+    String name;
+    int age;
+
+    Student(String n, int a) {  // Parameterized constructor
+        name = n;
+        age = a;
+    }
+}
+
+c) Copy Constructor (user-defined)
+
+Copies data from another object
+
+Student(Student s) {
+    this.name = s.name;
+    this.age = s.age;
+}
+
+ 2. Method Overloading
+
+Method Overloading means same method name but different parameters.
+
+Conditions:
+
+Method name must be same
+
+Parameters must be different in
+
+number, or
+
+type, or
+
+order
+
+Example:
+class Calculator {
+
+    int add(int a, int b) {      
+        return a + b;
+    }
+
+    int add(int a, int b, int c) {   // different number of parameters
+        return a + b + c;
+    }
+
+    double add(double a, double b) { // different data type
+        return a + b;
+    }
+}
+
+ Difference Between Constructor & Method Overloading
+Constructor	Method
+Used to initialize object	Used for operations
+No return type	Has return type
+Called automatically	Called manually
+Constructor overloading possible	Method overloading also possible

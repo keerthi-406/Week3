@@ -1,0 +1,85 @@
+Basic class relationships:
+
+1. Association
+
+Meaning: One class uses or works with another class.
+
+Both can exist independently.
+
+Relationship: “has-a”
+
+Example:
+
+class Student {
+    String name;
+}
+
+class Course {
+    String courseName;
+}
+
+
+A Student can join a Course → they are associated.
+
+2. Aggregation (Weak Has-A Relationship)
+
+Meaning: One class contains another class, but the contained object can exist independently.
+
+Example:
+
+class Library {
+    List<Book> books;  // Books can exist without library
+}
+
+
+Library has books, but Book can exist alone → weak relationship.
+
+3. Composition (Strong Has-A Relationship)
+
+Meaning: One class owns another class.
+If the main class is destroyed, the contained object also dies.
+
+Example:
+
+class House {
+    Room room;  // Room cannot exist without House
+}
+
+
+House → contains → Room
+Without house, room cannot exist → strong relationship.
+
+ 4. Inheritance (Is-A Relationship)
+
+Meaning: One class inherits properties of another class.
+
+Example:
+
+class Animal { }
+
+class Dog extends Animal { }
+
+
+Dog IS-A Animal.
+
+ 5. Dependency
+
+Meaning: One class depends on another class temporarily.
+Used mostly when passing objects as parameters.
+
+Example:
+
+class Driver {
+    void drive(Car c) { }
+}
+
+
+Driver depends on Car only while driving.
+
+Summary Table
+Relationship	Keyword	    Description	         Example
+Association	uses	   General connection	  Student → Course
+Aggregation	weak has-a	Part can exist without whole	Library → Books
+Composition	strong has-a	Part dies with whole	House → Rooms
+Inheritance	is-a	Parent → Child	Animal → Dog
+Dependency	depends on	Temporary use	Driver → Car
